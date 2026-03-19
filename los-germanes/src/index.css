@@ -1,0 +1,28 @@
+@import "tailwindcss";
+
+@import url('https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Space+Mono:wght@400;700&family=DM+Sans:wght@300;400;500&display=swap');
+
+:root {
+  --accent: #e8ff47;
+  --accent2: #ff3d1f;
+}
+
+* {
+  cursor: crosshair;
+}
+
+body {
+  background-color: #080808;
+  color: #f0ece4;
+  font-family: 'DM Sans', sans-serif;
+  overflow-x: hidden;
+}
+
+.font-bebas   { font-family: 'Bebas Neue', sans-serif; }
+.font-mono-sp { font-family: 'Space Mono', monospace; }
+
+/* Scrollbar */
+::-webkit-scrollbar       { width: 4px; }
+::-webkit-scrollbar-track { background: #080808; }
+::-webkit-scrollbar-thumb { background: #5a5a5a; }
+
